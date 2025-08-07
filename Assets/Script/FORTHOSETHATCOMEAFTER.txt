@@ -1,0 +1,3 @@
+For those that come after me most likely Sir Maynard or whoever that was
+
+I used Node.js json-server to create this if you want to make it work
